@@ -1,0 +1,275 @@
+{
+  "brands": [
+  {
+    "id": 1,
+    "name": "ALPHETA",
+    "path": "/static/cdn/images/brands/1.png",
+    "banner": "/static/cdn/images/banner/1.png",
+    "url": "/static/cdn/images/brands/Alpheta-Katalog-2022.pdf",
+    "urlEn": "/static/cdn/images/brands/Alpheta-Catalogue-2022.pdf",
+    "info": "Yüksek kalite standartlarına sahip, kullanıcı dostu yapışkan flasterler, bandajlar ve yara örtüleri ile hastane ve sağlık merkezleri için geliştirilmiştir.",
+    "infoEn": "Easy to use adhesive plasters, bandages and wound dressings that meet high quality standards are developed for hospitals and other healthcare institutions.",
+    "items": []
+  },
+  {
+    "id": 2,
+    "name": "BANDUFF",
+    "path": "/static/cdn/images/brands/banduff.png",
+    "banner": "/static/cdn/images/banner/2.png",
+    "url": "/static/cdn/images/brands/Banduff-2022.pdf",
+    "urlEn": "#",
+    "info": "Standart kalitede üretilmiş yara bantları ile perakende satış kanalları için geliştirilmiştir.",
+    "infoEn": "Plasters with standard quality are developed to be sold through retail sales channels.",
+    "items": [
+      
+    ]
+  },
+  {
+    "id": 3,
+    "name": "B-GOOD",
+    "path": "/static/cdn/images/brands/33.jpg",
+    "banner": "/static/cdn/images/banner/3.png",
+    "url": "http://bgood.com.tr/",
+    "urlEn": "http://bgood.com.tr/",
+    "info": "Yüksek kalite standartlarında üretilen, kullanıcı dostu yara bantları, yapışkanlı flasterler, bandajlar, yara örtüleri ve gelişmiş bakım ürünleri ile eczane kanalına özel olarak geliştirilmiştir.",
+    "infoEn": "User friendly plasters, adhesive tapes, bandages, wound dressings and advanced care products that are produced at high quality standards are developed to be sold in pharmacies.",
+    "items": [
+      
+    ]
+  },
+  {
+    "id": 4,
+    "name": "CLIVEX",
+    "path": "/static/cdn/images/brands/4.png",
+    "banner": "/static/cdn/images/banner/4.png",
+    "url": "/static/cdn/images/brands/Clivex-Katalog-2022.pdf",
+    "urlEn": "/static/cdn/images/brands/Clivex-Catalogue-2022.pdf",
+    "info": "Yüksek kalite standartlarına sahip, kullanıcı dostu yapışkan flasterler, bandajlar ve yara örtüleri ile hastane ve sağlık merkezleri için geliştirilmiştir.",
+    "infoEn": "Easy to use adhesive plasters, bandages and wound dressings that meet high quality standards are developed for hospitals and other healthcare institutions.",
+    "items": []
+  },
+  {
+    "id": 5,
+    "name": "GETWELL",
+    "path": "/static/cdn/images/brands/5.png",
+    "banner": "/static/cdn/images/banner/5.png",
+    "url": "https://getwell.com.tr",
+    "urlEn": "https://getwell.com.tr",
+    "info": "Yüksek kalite standartlarında üretilen, kullanıcı dostu yara bantları, gelişmiş bakım ürünleri ve bandajları ile perakende satış kanalları için geliştirilmiştir.",
+    "infoEn": "User friendly plasters, advanced care products and bandages that are produced at high quality standards are developed to be sold through retail sales channels.",
+    "items": []
+  },
+  {
+    "id": 6,
+    "name": "B-GOOD CARE",
+    "path": "/static/cdn/images/brands/care.jpg",
+    "banner": "/static/cdn/images/banner/care.jpg",
+    "url": "https://www.bgoodcare.com/",
+    "urlEn": "https://www.bgoodcare.com/",
+    "info": "Anne-bebek ve  tüm aile için doğal, temiz içerikli ve yüksek performanslı cilt, saç ve vücut bakım ürünleri ile eczane kanalı için geliştirilmiştir.",
+    "infoEn": "Clean, natural ingredient and high performance skin, hair and body care products developed for mothers, babies and the whole family; developed for pharmacy channel.",
+    "items": []
+  },
+  {
+    "id": 6,
+    "name": "TINY GREEN",
+    "path": "/static/cdn/images/brands/tiny.jpg",
+    "banner": "/static/cdn/images/banner/tiny.jpg",
+    "url": "https://thetinygreen.com/",
+    "urlEn": "https://thetinygreen.com/",
+    "info": "Bebek, çocuk ve yetişkinler için vegan formüllere sahip cilt, saç ve vücut bakım ürünleri ile ihracat satış kanalları için geliştirilmiştir.",
+    "infoEn": "Vegan and gentle hair, skin and body care formulas for babies, kids and adults; developed for export sales channels.",
+    "items": []
+  }
+],
+"products":[
+  {
+    "id": 1,
+    "name": "Bandajlar",
+    "nameEn": "Bandages",
+    "imagePath": "/static/cdn/images/db.jpg",
+    "type": "bandajlar",
+    "typeEn": "bandages"
+  },
+  {
+    "id": 3,
+    "name": "Cerrahi Maskeler",
+    "nameEn": "Surgical Masks",
+    "imagePath": "/static/cdn/images/cm.jpg",
+    "type": "cerrahi-maskeler",
+    "typeEn": "surgical-masks"
+    
+  },
+  {
+    "id": 2,
+    "name": "Dezenfektanlar",
+    "nameEn": "Disinfectants",
+    "imagePath": "/static/cdn/images/dz.jpg",
+    "type": "dezenfektanlar",
+    "typeEn": "disinfectants"
+  },
+  
+  {
+    "id": 4,
+    "name": "Dijital Ölçerler",
+    "nameEn": "Digital Gauges",
+    "imagePath": "/static/cdn/images/do.jpg",
+    "type": "digital-olcerler",
+    "typeEn": "digital-gauges"
+
+  },
+  {
+    "id": 5,
+    "name": "Gelişmiş Bakım Ürünleri",
+    "nameEn": "Advanced Care Products",
+    "imagePath": "/static/cdn/images/products/gbakimurnleri.jpg",
+    "type": "gelismis-bakim-urunleri",
+    "typeEn": "advanced-care-products"
+  },
+  {
+    "id": 6,
+    "name": "Göz Pedleri",
+    "nameEn": "Eye Pads",
+    "imagePath": "/static/cdn/images/gp.jpg",
+    "type": "goz-pedleri",
+    "typeEn": "eye-pads"
+  },
+  {
+    "id": 7,
+    "name": "Tıbbi Flasterler",
+    "nameEn": "Medical Patches",
+    "imagePath": "/static/cdn/images/fl.jpg",
+    "type": "tibbi-flasterler",
+    "typeEn": "medical-patches"
+  },
+  {
+    "id": 8,
+    "name": "Yara Bantları",
+    "nameEn": "Band-Aids",
+    "imagePath": "/static/cdn/images/products/ybantlari.jpg",
+    "type": "yara-bantlari",
+    "typeEn": "band-aids"
+  },
+  {
+    "id": 9,
+    "name": "Yara Örtüleri",
+    "nameEn": "Wound Dressings",
+    "imagePath": "/static/cdn/images/products/yortuleri.jpg",
+    "type": "yara-ortuleri",
+    "typeEn": "wound-dressings"
+  }
+],
+"news": [
+
+  {
+    "id"   : "1",
+    "date" : "01.07.2020",
+    "title": "Baby&You Dergisi, Aralık 2020",
+    "logo": "/static/cdn/images/news/Baby&You_12.2020.jpg",
+    "image": "",
+    "url"  : "news-1",
+    "text" : "<img src='/static/cdn/images/news/Baby&You_12.2020.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "2",
+    "date" : "01.07.2020",
+    "title": "Ekonomist Kobi Girişim Dergisi, Şubat 2021",
+    "logo": "/static/cdn/images/news/kobigirisim_02.2021-1.jpg",
+    "image": "",
+    "url"  : "news-2",
+    "text" : "<img src='/static/cdn/images/news/kobigirisim_02.2021-1.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "3",
+    "date" : "01.07.2020",
+    "title": "Ekonomist Kobi Girişim Dergisi, Şubat 2021",
+    "logo": "/static/cdn/images/news/KobiGirisim_02.2021.jpg",
+    "image": "",
+    "url"  : "news-3",
+    "text" : "<img src='/static/cdn/images/news/KobiGirisim_02.2021.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "4",
+    "date" : "01.07.2020",
+    "title": "Marie Claire Dergisi, Şubat 2021",
+    "logo": "/static/cdn/images/news/marieclaire_02.2021.jpg",
+    "image": "",
+    "url"  : "news-4",
+    "text" : "<img src='/static/cdn/images/news/marieclaire_02.2021.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "5",
+    "date" : "01.07.2020",
+    "title": "Medikal Plus Dergisi, Ocak 2021",
+    "logo": "/static/cdn/images/news/Medikal_Plus-01.2021.jpg",
+    "image": "",
+    "url"  : "news-5",
+    "text" : "<img src='/static/cdn/images/news/Medikal_Plus-01.2021.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "6",
+    "date" : "01.07.2020",
+    "title": "Medikal News Dergisi, Şubat 2021",
+    "logo": "/static/cdn/images/news/Medikalnews_02.2021.jpg",
+    "image": "",
+    "url"  : "news-6",
+    "text" : "<img src='/static/cdn/images/news/Medikalnews_02.2021.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "7",
+    "date" : "01.07.2020",
+    "title": "OTC News Dergisi, Ocak 2021",
+    "logo": "/static/cdn/images/news/OtcnewsDergisi_01.2021.jpg",
+    "image": "",
+    "url"  : "news-7",
+    "text" : "<img src='/static/cdn/images/news/OtcnewsDergisi_01.2021.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "8",
+    "date" : "01.07.2020",
+    "title": "OTC News Dergisi, Krem Ocak 2021",
+    "logo": "/static/cdn/images/news/OtcnewsDergisi_Krem_01.2021.jpg",
+    "image": "",
+    "url"  : "news-8",
+    "text" : "<img src='/static/cdn/images/news/OtcnewsDergisi_Krem_01.2021.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "9",
+    "date" : "01.07.2020",
+    "title": "Para Dergisi, Aralık 2020",
+    "logo": "/static/cdn/images/news/paradergisi_12.2020.jpg",
+    "image": "",
+    "url"  : "news-9",
+    "text" : "<img src='/static/cdn/images/news/paradergisi_12.2020.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "10",
+    "date" : "01.07.2020",
+    "title": "Pharmetic Sağlık Dergisi, Ocak 2021",
+    "logo": "/static/cdn/images/news/Pharmetic_Saglik-01.2021.jpg",
+    "image": "",
+    "url"  : "news-10",
+    "text" : "<img src='/static/cdn/images/news/Pharmetic_Saglik-01.2021.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "11",
+    "date" : "01.07.2020",
+    "title": "Sağlık&Yaşam Dergisi, Ocak 2021",
+    "logo": "/static/cdn/images/news/saglik&yasam_01.2021.jpg",
+    "image": "",
+    "url"  : "news-11",
+    "text" : "<img src='/static/cdn/images/news/saglik&yasam_01.2021.jpg' width='100%' alt='' /> "
+  },
+  {
+    "id"   : "12",
+    "date" : "01.07.2020",
+    "title": "Women Style Dergisi, Aralık 2020",
+    "logo": "/static/cdn/images/news/Womens_Style_12.2020.jpg",
+    "image": "",
+    "url"  : "news-12",
+    "text" : "<img src='/static/cdn/images/news/Womens_Style_12.2020.jpg' width='100%' alt='' /> "
+  }
+  
+]
+
+}

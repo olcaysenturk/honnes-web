@@ -1,0 +1,55 @@
+{
+  "name": "capanext",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node index.js",
+    "test": "jest --watch",
+    "production": "NODE_ENV=production && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@testing-library/user-event": "^7.1.2",
+    "@zeit/next-css": "^1.0.1",
+    "@zeit/next-sass": "^1.0.1",
+    "bootstrap": "^4.5.2",
+    "emailjs-com": "^2.6.4",
+    "express": "^4.17.1",
+    "google-maps-react": "^2.0.6",
+    "isomorphic-unfetch": "^3.1.0",
+    "next": "latest",
+    "next-i18next": "^8.5.5",
+    "next-images": "^1.6.2",
+    "next-link": "^2.0.0",
+    "node-sass": "^4.14.1",
+    "react": "^17.0.2",
+    "react-alice-carousel": "^1.19.3",
+    "react-dom": "^17.0.2",
+    "react-expandable-grid": "^1.0.3",
+    "react-hamburger-menu": "^1.2.1",
+    "react-image-magnify": "^2.7.4",
+    "react-media-player": "^0.7.9",
+    "react-pagination-list": "^1.0.8",
+    "react-router-dom": "^5.2.0",
+    "react-scripts": "3.4.3",
+    "react-tabs": "^3.1.1",
+    "reactstrap": "^8.7.1",
+    "server.js": "^1.0.0",
+    "swiper": "^6.4.15",
+    "yarn": "^1.22.10"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^4.2.4",
+    "@testing-library/react": "^9.5.0",
+    "canvas": "^2.9.1",
+    "jest": "^28.1.0"
+  },
+  "resolutions": {
+    "jest-environment-jsdom": "27.4.6"
+  }
+}
