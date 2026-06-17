@@ -287,7 +287,7 @@ export default function Scroll() {
         document.getElementsByTagName('head')[0].appendChild(script);
         
         setTimeout(() => {
-          const uluru = { lat:  40.855419451654235, lng: 29.37492682674417 };
+          const uluru = { lat:  40.8801407566483, lng: 29.40081423068328 };
           const map = new google.maps.Map(
               document.getElementById('maps'), { zoom: 19, center: uluru });
           const marker = new google.maps.Marker({ position: uluru, map: map });

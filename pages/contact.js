@@ -34,8 +34,8 @@ function ContactUs({contextLanguage}) {
                   <div className={"item"}>
                     <span className={"ico place"}></span>
                     <span className={"text-item"}>
-                      Cumhuriyet Mah. Karayel Sok. No: 14 <br />
-                      Çayırova / KOCAELİ
+                      Aydınlı - KOSB, Melek Aras Blv. No:37 <br />
+                      34953 Tuzla / İstanbul
                     </span>
                   </div>
                   <div className={"item"}>

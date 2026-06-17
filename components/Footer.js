@@ -61,8 +61,8 @@ export default class Footer extends Component {
           
 
           <Col className={"adress"} xs={"12"} sm={"12"} md={"12"} lg={"4"}>
-          Cumhuriyet Mah. Karayel Sok. No: 14<br/>
-          Çayırova / KOCAELİ<br/>
+          Aydınlı - KOSB, Melek Aras Blv. No:37<br/>
+          34953 Tuzla / İstanbul<br/>
           </Col>
           <Col className={"footerSocial"} xs={"12"} sm={"12"} md={"12"} lg={"3"}>
             <a className={"numberMail"} href={"tel:02626588960"}>0 262 658 89 60 </a>
